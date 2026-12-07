@@ -8,8 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:venkateshpatil124@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://komarev.com/ghpvc/?username=Vvp999&style=for-the-badge&color=76B900&label=Profile+views" alt="profile views"/>
 </p>
 
@@ -19,15 +18,40 @@
 
 - 🎓 **M.Sc. Artificial Intelligence & Robotics** at Hochschule Hof, Germany
 - 🤖 I build robots in **simulation** and connect them to **real hardware**: Isaac Sim, ROS 2, ESP32
-- 🔭 Currently working on **sim-to-real**: robot-arm teleoperation, synthetic data for YOLO, digital twins
+- 🔭 Currently working on **sim-to-real**: CAD-to-robot pipelines, synthetic data for YOLO, robot picking in Isaac Sim
 - 💼 **Open to Werkstudent / internship roles** in robotics, simulation and computer vision
 - 📍 Bavaria, Germany
 
 ---
 
-## 🚀 Featured project
+## 🚀 Featured projects
 
 <table>
+<tr>
+<td width="55%" valign="top">
+
+### [CAD-to-Robot](https://github.com/Vvp999/cad2robot)
+**From a CAD file to a robot pick, without manual labelling.** Synthetic images rendered in **Isaac Sim** train a **YOLO11** detector that finds a real 3D-printed part, and a simulated **Franka** arm picks it.
+
+- 🎯 **19 / 19** real photos found, **0** false detections, trained only on synthetic data
+- 🦾 Live sim cell (camera → detector → Franka pick): **96 / 100** parts picked, 24 ms per detection
+- 🔍 Each detector version fixed a shortcut the model had learned, found by testing on real photos
+- 🛣️ Next: physics conveyor, ROS 2 and a real robot arm
+
+<p>
+  <img src="https://img.shields.io/badge/Isaac%20Sim-76B900?style=flat-square&logo=nvidia&logoColor=white"/>
+  <img src="https://img.shields.io/badge/YOLO11-00FFFF?style=flat-square&logoColor=black"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+</p>
+
+</td>
+<td width="45%" align="center">
+  <a href="https://github.com/Vvp999/cad2robot">
+    <img src="https://raw.githubusercontent.com/Vvp999/cad2robot/main/docs/sim_pick.gif" width="300" alt="Franka arm picking the CAD V-block in Isaac Sim"/>
+  </a>
+</td>
+</tr>
 <tr>
 <td width="55%" valign="top">
 
@@ -37,14 +61,10 @@
 - ⚡ ESP32 firmware (C++): calibrated 50 Hz sampling + custom serial protocol
 - 🐍 Python `rclpy` bridge → `/cmd_vel` with fail-safe stop
 - 🧩 Isaac Sim OmniGraph: ROS 2 subscriber → differential controller → wheel joints
-- 👀 LCD1602 eyes with custom glyphs: gaze, blink, moods
-- 🛣️ Next: robot arm, RViz odometry, synthetic-data YOLO
 
 <p>
-  <img src="https://img.shields.io/badge/Isaac%20Sim-76B900?style=flat-square&logo=nvidia&logoColor=white"/>
   <img src="https://img.shields.io/badge/ROS%202-22314E?style=flat-square&logo=ros&logoColor=white"/>
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
 </p>
 
@@ -61,26 +81,18 @@
 
 ## 🤖 More projects
 
-<p align="center">
-  <a href="https://github.com/Vvp999/MyRosProject"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Vvp999&repo=MyRosProject&theme=github_dark&hide_border=true&title_color=76B900" alt="MyRosProject"/></a>
-  <a href="https://github.com/Vvp999/smart-room-assistant-yolo"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Vvp999&repo=smart-room-assistant-yolo&theme=github_dark&hide_border=true&title_color=76B900" alt="smart-room-assistant-yolo"/></a>
-  <a href="https://github.com/Vvp999/smart-room-assistant-v1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Vvp999&repo=smart-room-assistant-v1&theme=github_dark&hide_border=true&title_color=76B900" alt="smart-room-assistant-v1"/></a>
-  <a href="https://github.com/Vvp999/AI-Travel-Planner"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Vvp999&repo=AI-Travel-Planner&theme=github_dark&hide_border=true&title_color=76B900" alt="AI-Travel-Planner"/></a>
-</p>
-
 | Project | What it does | Tech |
 |---|---|---|
-| 🐢 **[TurtleBot3 indoor service robot](https://github.com/Vvp999/MyRosProject)** | Autonomous mapping, navigation and obstacle avoidance in Gazebo | ROS 2 · Nav2 · SLAM · Gazebo |
-| 🚁 **Drone-based precision agriculture** | Detects crop diseases with a CNN and GPS-tags affected areas | Python · TensorFlow · OpenCV |
-| 🏠 **[Smart room assistant (YOLO)](https://github.com/Vvp999/smart-room-assistant-yolo)** | Real-time object detection for a smart-room assistant | Python · YOLO · OpenCV |
-| ✈️ **[AI Travel Planner](https://github.com/Vvp999/AI-Travel-Planner)** | AI-based travel planning app | Python |
+| 🏠 **[Smart Room Assistant Robot](https://github.com/Vvp999/smart-room-assistant-yolo)** | Voice-controlled TurtleBot3: says a room → Nav2 drives there → YOLO11 scans for objects (mAP50 0.94) | ROS 2 · Nav2 · SLAM · Gazebo · YOLO11 |
+| ✈️ **[AI Travel Planner](https://github.com/Vvp999/AI-Travel-Planner)** | LLM agent that plans German train trips with live weather, Deutsche Bahn timetables and a budget check | Python · Claude API · tool calling |
+| 🚁 **Drone-based precision agriculture** (Bachelor thesis) | Quadcopter with a CNN that detects crop diseases (93.5%) and GPS-tags them | Python · TensorFlow · OpenCV |
 
 ---
 
 ## 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ros,python,cpp,opencv,tensorflow,arduino,raspberrypi,linux,ubuntu,git,github,matlab,vscode&perline=7" alt="skills"/>
+  <img src="https://skillicons.dev/icons?i=ros,python,cpp,opencv,pytorch,tensorflow,arduino,linux,ubuntu,git,github,matlab,vscode&perline=7" alt="skills"/>
 </p>
 
 <p align="center">
